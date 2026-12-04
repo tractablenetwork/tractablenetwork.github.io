@@ -1,0 +1,854 @@
+[
+  {
+    "slot": "A",
+    "start": "2027-01-14T08:00:00+00:00",
+    "anchor_zone": "Europe/Berlin",
+    "anchor_local": "2027-01-14T09:00:00+01:00",
+    "la_date": "2027-01-14",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-01-14",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-01-14",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-01-14",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-01-14",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-01-14",
+        "time": "03:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-01-14",
+        "time": "05:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-01-14",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-01-14",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-01-14",
+        "time": "13:30",
+        "work_hours": true,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-01-14",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-02-11T16:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-02-11T08:00:00-08:00",
+    "la_date": "2027-02-11",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-02-11",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-02-11",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-02-11",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-02-11",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-02-11",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-02-11",
+        "time": "13:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-02-11",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-02-11",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-02-11",
+        "time": "21:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-02-12",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": true
+      }
+    }
+  },
+  {
+    "slot": "C",
+    "start": "2027-03-12T01:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-03-11T17:00:00-08:00",
+    "la_date": "2027-03-11",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-03-11",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-03-11",
+        "time": "18:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-03-11",
+        "time": "18:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-03-11",
+        "time": "19:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-03-11",
+        "time": "20:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-03-11",
+        "time": "22:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-03-12",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "eu": {
+        "date": "2027-03-12",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "in": {
+        "date": "2027-03-12",
+        "time": "06:30",
+        "work_hours": false,
+        "next_day": true
+      },
+      "sg": {
+        "date": "2027-03-12",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": true
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-04-08T15:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-04-08T08:00:00-07:00",
+    "la_date": "2027-04-08",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-04-08",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-04-08",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-04-08",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-04-08",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-04-08",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-04-08",
+        "time": "12:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-04-08",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-04-08",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-04-08",
+        "time": "20:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-04-08",
+        "time": "23:00",
+        "work_hours": false,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "A",
+    "start": "2027-05-13T07:00:00+00:00",
+    "anchor_zone": "Europe/Berlin",
+    "anchor_local": "2027-05-13T09:00:00+02:00",
+    "la_date": "2027-05-13",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-05-13",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-05-13",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-05-13",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-05-13",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-05-13",
+        "time": "03:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-05-13",
+        "time": "04:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-05-13",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-05-13",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-05-13",
+        "time": "12:30",
+        "work_hours": true,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-05-13",
+        "time": "15:00",
+        "work_hours": true,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-06-10T15:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-06-10T08:00:00-07:00",
+    "la_date": "2027-06-10",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-06-10",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-06-10",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-06-10",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-06-10",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-06-10",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-06-10",
+        "time": "12:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-06-10",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-06-10",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-06-10",
+        "time": "20:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-06-10",
+        "time": "23:00",
+        "work_hours": false,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "C",
+    "start": "2027-07-09T00:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-07-08T17:00:00-07:00",
+    "la_date": "2027-07-08",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-07-08",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-07-08",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-07-08",
+        "time": "18:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-07-08",
+        "time": "19:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-07-08",
+        "time": "20:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-07-08",
+        "time": "21:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-07-09",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "eu": {
+        "date": "2027-07-09",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "in": {
+        "date": "2027-07-09",
+        "time": "05:30",
+        "work_hours": false,
+        "next_day": true
+      },
+      "sg": {
+        "date": "2027-07-09",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": true
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-08-12T15:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-08-12T08:00:00-07:00",
+    "la_date": "2027-08-12",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-08-12",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-08-12",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-08-12",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-08-12",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-08-12",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-08-12",
+        "time": "12:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-08-12",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-08-12",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-08-12",
+        "time": "20:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-08-12",
+        "time": "23:00",
+        "work_hours": false,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "A",
+    "start": "2027-09-09T07:00:00+00:00",
+    "anchor_zone": "Europe/Berlin",
+    "anchor_local": "2027-09-09T09:00:00+02:00",
+    "la_date": "2027-09-09",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-09-09",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-09-09",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-09-09",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-09-09",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-09-09",
+        "time": "03:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-09-09",
+        "time": "04:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-09-09",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-09-09",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-09-09",
+        "time": "12:30",
+        "work_hours": true,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-09-09",
+        "time": "15:00",
+        "work_hours": true,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-10-14T15:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-10-14T08:00:00-07:00",
+    "la_date": "2027-10-14",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-10-14",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-10-14",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-10-14",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-10-14",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-10-14",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-10-14",
+        "time": "12:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-10-14",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-10-14",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-10-14",
+        "time": "20:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-10-14",
+        "time": "23:00",
+        "work_hours": false,
+        "next_day": false
+      }
+    }
+  },
+  {
+    "slot": "C",
+    "start": "2027-11-12T01:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-11-11T17:00:00-08:00",
+    "la_date": "2027-11-11",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-11-11",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-11-11",
+        "time": "18:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-11-11",
+        "time": "18:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-11-11",
+        "time": "19:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-11-11",
+        "time": "20:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-11-11",
+        "time": "22:00",
+        "work_hours": false,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-11-12",
+        "time": "01:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "eu": {
+        "date": "2027-11-12",
+        "time": "02:00",
+        "work_hours": false,
+        "next_day": true
+      },
+      "in": {
+        "date": "2027-11-12",
+        "time": "06:30",
+        "work_hours": false,
+        "next_day": true
+      },
+      "sg": {
+        "date": "2027-11-12",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": true
+      }
+    }
+  },
+  {
+    "slot": "B",
+    "start": "2027-12-09T16:00:00+00:00",
+    "anchor_zone": "America/Los_Angeles",
+    "anchor_local": "2027-12-09T08:00:00-08:00",
+    "la_date": "2027-12-09",
+    "lab": null,
+    "topic": null,
+    "times": {
+      "la": {
+        "date": "2027-12-09",
+        "time": "08:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "az": {
+        "date": "2027-12-09",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "mt": {
+        "date": "2027-12-09",
+        "time": "09:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ct": {
+        "date": "2027-12-09",
+        "time": "10:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "ny": {
+        "date": "2027-12-09",
+        "time": "11:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "br": {
+        "date": "2027-12-09",
+        "time": "13:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "uk": {
+        "date": "2027-12-09",
+        "time": "16:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "eu": {
+        "date": "2027-12-09",
+        "time": "17:00",
+        "work_hours": true,
+        "next_day": false
+      },
+      "in": {
+        "date": "2027-12-09",
+        "time": "21:30",
+        "work_hours": false,
+        "next_day": false
+      },
+      "sg": {
+        "date": "2027-12-10",
+        "time": "00:00",
+        "work_hours": false,
+        "next_day": true
+      }
+    }
+  }
+]
