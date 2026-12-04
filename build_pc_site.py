@@ -83,6 +83,8 @@ def build():
     .join { display:flex; justify-content:center; margin-top:1.1rem; font-size:.9375rem; }
     .join a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.65rem 1.35rem; border:1px solid var(--heading); border-radius:999px; background:var(--heading); color:#fff; font-weight:500; text-decoration:none; transition:background-color 150ms ease, transform 150ms cubic-bezier(.23,1,.32,1); }
     .join a:active { transform:scale(.98); }
+    .subscriptions { display:flex; flex-wrap:wrap; justify-content:center; gap:0 1.35rem; margin-top:.35rem; font-size:.9375rem; }
+    .subscriptions a { display:inline-flex; align-items:center; min-height:44px; }
     a { color:var(--link); text-underline-offset:.2em; text-decoration-thickness:1px; }
     a:focus-visible, select:focus-visible { outline:2px solid var(--link); outline-offset:4px; }
     section { margin-top:2.5rem; }
@@ -148,6 +150,7 @@ def build():
     <div class="brand"><img src="__LOGO__" alt="" width="56" height="56"><h1>Tractable Network</h1></div>
     <p class="intro">A monthly gathering for the probabilistic circuits community, with a lab presentation followed by informal conversation on <a href="https://www.gather.town/">Gather Town</a>.</p>
     <p class="join"><a href="https://join.slack.com/t/tractablenetworkgroup/shared_invite/zt-4j9poc3wi-92u0CEvZawg51Q_SV5IzpQ">Join us on Slack</a></p>
+    <p class="subscriptions"><a href="https://calendar.google.com/calendar?cid=ZWNlODMxZjQxZjFiMDcxNTg3NjFhNDU1NWFlY2U1ZmI5YWU3YTA2MWRhY2NlZDMwZDM1NDIxMDhhM2Y1YjJlY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t">Subscribe to Google Calendar</a><a href="https://groups.google.com/g/tractablenetwork">Email announcements</a></p>
     <section aria-labelledby="next-title">
       <div class="next-heading">
         <h2 id="next-title">Next talk <span>(tentative)</span></h2>
